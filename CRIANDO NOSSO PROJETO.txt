@@ -1,0 +1,9 @@
+CRIANDO NOSSO PROJETO
+
+-> C:\Users\SeuUsuario\Projetos\Sketchus
+|
+└──> 	cd /
+	cd Users/Usuário
+	mkdir Projects
+	cd Projects
+	mkdir Sketchus
